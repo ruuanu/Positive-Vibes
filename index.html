@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Positive Vibes — Home</title>
+  <meta name="description" content="Daily positivity, motivational tips, affirmations and inspiring stories to boost your mindset." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Positive Vibes</h1>
+        <p class="tagline">Daily positivity, motivation & a growth mindset.</p>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="highlights.html">Highlights</a></li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+
+
+
+   
+    <div class="hero container" aria-hidden="false">
+      <div class="hero-content">
+        <h2>Welcome — Start Your Positive Journey</h2>
+        <p class="lead">We help you build uplifting daily habits, affirmations, and inspiring stories to keep your mindset bright.</p>
+        <div class="hero-ctas">
+          <button id="cta-start" class="btn primary" aria-controls="highlights" onclick="document.location='small-steps.html'">Start Your Journey</button>
+          <button id="cta-explore" class="btn ghost" onclick="document.location='newsletter.html'">Join Newsletter</button>
+        </div>
+      </div>
+
+     
+      <figure class="hero-image" aria-hidden="true">
+        <img loading="lazy"
+             src="https://images.pexels.com/photos/8531237/pexels-photo-8531237.jpeg"
+             alt="Sunrise over hills — inspiration and fresh start"
+             width="800" height="450">
+      </figure>
+    </div>
+  </header>
+
+  
+  <main id="main" tabindex="-1">
+
+    
+    <section class="quote-section" aria-labelledby="quote-heading">
+      <div class="container">
+        <h3 id="quote-heading">🌟 Daily Inspiration</h3>
+        <div class="quote-card" role="region" aria-live="polite">
+          <p id="quote-text" class="quote">Loading inspirational quote…</p>
+          <div class="quote-actions">
+            <button id="new-quote" class="btn">New Quote</button>
+            <button id="share-quote" class="btn ghost" title="Share quote" aria-label="Share quote">Share</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="highlights" class="highlights" aria-labelledby="highlights-heading">
+      <div class="container">
+        <h3 id="highlights-heading">Quick Highlights</h3>
+        <div class="cards">
+          <article class="card" aria-labelledby="tips-title">
+            <h4 id="tips-title">Positive Thinking Tips</h4>
+            <p>Practical, easy-to-follow tips to reframe your thoughts and build lasting optimism.</p>
+            <a href="tips.html" class="card-link" aria-label="Read positive thinking tips">Read tips →</a>
+          </article>
+
+          <article class="card" aria-labelledby="affirm-title">
+            <h4 id="affirm-title">Daily Affirmations</h4>
+            <p>Short, powerful affirmations you can repeat every morning to set the tone for your day.</p>
+            <a href="affirmations.html" class="card-link" aria-label="Explore daily affirmations">Explore affirmations →</a>
+          </article>
+
+          <article class="card" aria-labelledby="stories-title">
+            <h4 id="stories-title">Inspiring Stories</h4>
+            <p>Real-life stories of people who turned challenges into opportunities — for motivation and hope.</p>
+            <a href="stories.html" class="card-link" aria-label="Read inspiring stories">Read stories →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="callout" aria-hidden="false">
+      <div class="container">
+        <div class="callout-inner">
+          <div class="callout-text">
+            <h3>Small daily steps lead to big change</h3>
+            <p>Try our 7-day positivity mini-challenge — simple prompts every day to build momentum.</p>
+            <a href="small-steps.html" class="btn primary">Start 7-Day Challenge</a>
+          </div>
+          <div class="callout-image">
+            <img loading="lazy"
+                 src="https://images.pexels.com/photos/8530197/pexels-photo-8530197.jpeg"
+                 alt="Person walking on path at sunrise" width="600" height="350">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="newsletter" class="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <h3 id="newsletter-heading">Join Our Newsletter</h3>
+        <p>Get a weekly roundup of motivating articles, affirmations and a fresh quote every Monday.</p>
+
+        <form id="newsletter-form" class="subscribe-form" novalidate>
+          <label for="sub-name" class="visually-hidden">Full name</label>
+          <input id="sub-name" name="name" type="text" placeholder="Your name (optional)" />
+
+          <label for="sub-email" class="visually-hidden">Email address</label>
+          <input id="sub-email" name="email" type="email" placeholder="Your email" required aria-required="true" />
+
+          <button type="submit" class="btn primary">Subscribe</button>
+        </form>
+
+        <p id="sub-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Footer -->
+  <footer id="footer" class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="#" aria-label="About">About</a>
+        <a href="#" aria-label="Privacy">Privacy</a>
+        <a href="contact.html" aria-label="Contact">Contact</a>
+      </div>
+      <div class="copyright">
+        © <span id="year"></span> Positive Vibes — All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

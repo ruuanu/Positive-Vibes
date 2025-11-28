@@ -1,0 +1,199 @@
+:root{
+  --bg:#f7fbff;
+  --card:#ffffff;
+  --primary:#4ea8de;
+  --accent:#ffb76b;
+  --muted:#6b7280;
+  --radius:12px;
+  --container:1100px;
+  --gap:20px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+  font-size:16px;
+}
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:0 18px;
+}
+
+.visually-hidden{
+  position:absolute!important;
+  height:1px; width:1px;
+  overflow:hidden;
+  clip:rect(1px,1px,1px,1px);
+  white-space:nowrap;
+}
+
+.skip-link{
+  position:absolute;
+  left:-999px;
+  top:auto;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  background:#000;color:#fff;padding:8px 12px;border-radius:6px;
+}
+.skip-link:focus{
+  left:18px; top:18px; width:auto; height:auto; z-index:1000;
+}
+
+.site-header{
+  background:linear-gradient(135deg,var(--accent),var(--primary));
+  color:#fff;
+  padding:18px 0 28px;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.brand h1{margin:0;font-size:20px;letter-spacing:0.2px}
+.tagline{margin-top:6px;font-size:13px;opacity:0.95}
+
+.nav ul{display:flex;gap:12px;list-style:none;margin:0;padding:0}
+.nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600;font-size:14px;opacity:0.95}
+.nav a:hover{text-decoration:underline}
+
+.video-box-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.video-box-section h2 {
+    color: #0072b1;
+    font-size: 28px;
+}
+
+.video-box-section p {
+    margin-bottom: 15px;
+}
+
+.video-box-section .video-box {
+    width: 90%;
+    max-width: 800px;
+    border-radius: 15px;
+    margin-top: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.video-box-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.video-box-section h2 {
+    color: #0072b1;
+    font-size: 28px;
+}
+
+.video-box-section p {
+    margin-bottom: 15px;
+}
+
+.video-box-section .video-box {
+    width: 90%;
+    max-width: 800px;
+    border-radius: 15px;
+    margin-top: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+.header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #b39ddb, #d1c4e9);
+    color: #fff;
+}
+
+.header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.story-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+    transform: translateY(20px);
+    opacity: 0;
+}
+
+.story-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.story-card h3 {
+    font-size: 22px;
+    padding: 15px 20px 5px;
+    color: #6a1b9a;
+}
+
+.story-card p {
+    padding: 0 20px 20px;
+    font-size: 15px;
+    color: #444;
+}
+
+.story-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.site-footer{background:#0b1220;color:#e6eef8;padding:18px 0;margin-top:24px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.footer-links a{color:rgba(230,238,248,0.9);text-decoration:none;margin-right:12px;font-size:14px}
+
+@media (max-width:900px){
+  .highlights .cards{grid-template-columns:repeat(2,1fr)}
+  .hero h2{font-size:28px}
+  .callout-image img{width:240px}
+}
+@media (max-width:620px){
+  .header-inner{flex-direction:column;align-items:flex-start}
+  .nav ul{flex-wrap:wrap}
+  .highlights .cards{grid-template-columns:1fr}
+  .callout-inner{flex-direction:column-reverse}
+  .hero-image{order:2}
+  .hero-content{order:1}
+  .hero h2{font-size:22px}
+}
